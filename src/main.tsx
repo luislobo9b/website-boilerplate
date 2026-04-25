@@ -2,18 +2,19 @@ import { StrictMode } from "react"
 import { createRoot } from "react-dom/client"
 
 import "./index.css"
-import Hero from "./Hero.tsx"
-import { ThemeProvider } from "@/components/theme-provider.tsx"
-import { TooltipProvider } from "./components/ui/tooltip.tsx"
+import { Hero } from "./components/Hero.tsx"
+import { AboutMe } from "./components/AboutMe.tsx"
+import { Portfolio } from "./components/Portfolio.tsx"
+import { ContactMe } from "./components/ContactMe.tsx"
+import { Providers } from "./providers.tsx"
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <ThemeProvider>
-      <TooltipProvider>
-        <TooltipProvider>
-          <Hero />
-        </TooltipProvider>
-      </TooltipProvider>
-    </ThemeProvider>
+    <Providers>
+      <Hero />
+      <AboutMe />
+      <Portfolio />
+      <ContactMe />
+    </Providers>
   </StrictMode>
 )
