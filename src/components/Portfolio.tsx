@@ -33,12 +33,15 @@ const portfolioItems = [
 
 function Portfolio() {
   return (
-    <section data-slot="portfolio" className="grid h-screen w-full">
+    <section
+      data-slot="portfolio"
+      className="container mx-auto prose grid h-screen w-full max-w-full"
+    >
       {portfolioItems.map((item) => (
         <div
           key={item.title}
           data-slot="portfolio-item"
-          className="grid min-h-dvh grid-cols-1 gap-4 md:grid-cols-2"
+          className="container prose grid min-h-dvh grid-cols-1 gap-4 md:grid-cols-2"
         >
           <div>
             <h1>{item.title}</h1>
