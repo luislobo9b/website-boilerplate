@@ -1,3 +1,36 @@
+import {
+  FaVuejs,
+  FaHtml5,
+  FaCss3,
+  FaJs,
+  FaPython,
+  FaBootstrap,
+  FaGit,
+  FaGithub,
+  FaSass,
+} from "react-icons/fa6"
+import { SiC, SiTailwindcss } from "react-icons/si"
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip"
+
+function _Tooltip({
+  children,
+  name,
+}: {
+  children: React.ReactNode
+  name: string
+}) {
+  return (
+    <Tooltip>
+      <TooltipTrigger>{children}</TooltipTrigger>
+      <TooltipContent>{name}</TooltipContent>
+    </Tooltip>
+  )
+}
+
 const portfolioItems = [
   {
     title: "Web design & development",
@@ -5,6 +38,20 @@ const portfolioItems = [
     list: ["Web development", "Web design", "UX & UI design"],
     image: "Web design CMS and DXP",
     imgName: "1.jpg",
+    iconList: [
+      <_Tooltip key="html" name="HTML5">
+        <FaHtml5 className="text-[#E34F26]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="js" name="JavaScript">
+        <FaJs className="text-[#F7DF1E]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="c" name="C">
+        <SiC className="text-[#A8B9CC]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="sass" name="Sass">
+        <FaSass className="text-[#CC6699]" size={36} />
+      </_Tooltip>,
+    ],
   },
   {
     title: "Web applications",
@@ -12,6 +59,29 @@ const portfolioItems = [
     list: ["React.js", "Next.js", "Node.js", "Laravel", "Javascript"],
     image: "Web app development",
     imgName: "2.jpg",
+    iconList: [
+      <_Tooltip key="html" name="HTML5">
+        <FaHtml5 className="text-[#E34F26]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="js" name="JavaScript">
+        <FaJs className="text-[#F7DF1E]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="python" name="Python">
+        <FaPython className="text-[#3776AB]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="vue" name="Vue.js">
+        <FaVuejs className="text-[#42B983]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="bootstrap" name="Bootstrap">
+        <FaBootstrap className="text-[#7952B3]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="tailwind" name="Tailwind CSS">
+        <SiTailwindcss className="text-[#06B6D4]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="github" name="GitHub">
+        <FaGithub className="text-[#181717]" size={36} />
+      </_Tooltip>,
+    ],
   },
   {
     title: "Mobile applications",
@@ -19,6 +89,29 @@ const portfolioItems = [
     list: ["iOS apps", "Android apps", "Hybrid apps"],
     image: "Mobile app development",
     imgName: "3.jpg",
+    iconList: [
+      <_Tooltip key="css" name="CSS3">
+        <FaCss3 className="text-[#1572B6]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="js" name="JavaScript">
+        <FaJs className="text-[#F7DF1E]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="c" name="C">
+        <SiC className="text-[#A8B9CC]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="vue" name="Vue.js">
+        <FaVuejs className="text-[#42B983]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="tailwind" name="Tailwind CSS">
+        <SiTailwindcss className="text-[#06B6D4]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="git" name="Git">
+        <FaGit className="text-[#F05032]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="sass" name="Sass">
+        <FaSass className="text-[#CC6699]" size={36} />
+      </_Tooltip>,
+    ],
   },
   {
     title: "UX/UI & Product design",
@@ -26,6 +119,20 @@ const portfolioItems = [
     list: ["UX & UI design services"],
     image: "User experience design",
     imgName: "4.jpg",
+    iconList: [
+      <_Tooltip key="html" name="HTML5">
+        <FaHtml5 className="text-[#E34F26]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="vue" name="Vue.js">
+        <FaVuejs className="text-[#42B983]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="tailwind" name="Tailwind CSS">
+        <SiTailwindcss className="text-[#06B6D4]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="git" name="Git">
+        <FaGit className="text-[#F05032]" size={36} />
+      </_Tooltip>,
+    ],
   },
   {
     title: "Discovery & Strategy",
@@ -33,6 +140,23 @@ const portfolioItems = [
     list: ["Discovery phase"],
     image: "Discovery and strategy",
     imgName: "5.jpg",
+    iconList: [
+      <_Tooltip key="html" name="HTML5">
+        <FaHtml5 className="text-[#E34F26]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="python" name="Python">
+        <FaPython className="text-[#3776AB]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="vue" name="Vue.js">
+        <FaVuejs className="text-[#42B983]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="tailwind" name="Tailwind CSS">
+        <SiTailwindcss className="text-[#06B6D4]" size={36} />
+      </_Tooltip>,
+      <_Tooltip key="github" name="GitHub">
+        <FaGithub className="text-[#181717]" size={36} />
+      </_Tooltip>,
+    ],
   },
 ]
 
@@ -42,7 +166,7 @@ function Portfolio() {
       data-slot="portfolio"
       className="container mx-auto prose grid w-full max-w-full"
     >
-      {portfolioItems.map(({ title, text, list, image, imgName }) => (
+      {portfolioItems.map(({ title, text, list, image, imgName, iconList }) => (
         <div
           key={title}
           data-slot="portfolio-item"
@@ -56,7 +180,10 @@ function Portfolio() {
                   <p className="text-justify">{text}</p>
                 </div>
               </div>
-              <ul>
+              <div className="flex flex-wrap gap-3">
+                {iconList.map((icon) => icon)}
+              </div>
+              <ul className="mt-5">
                 {list.map((listItem) => (
                   <li key={listItem}>{listItem}</li>
                 ))}
